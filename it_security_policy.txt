@@ -1,0 +1,3 @@
+Passwords must be at least 14 characters long. Multi-factor authentication is required for all company systems.
+
+Report lost laptops or suspected phishing emails to the security team within one hour at security@example.com.
